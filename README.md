@@ -1,21 +1,3 @@
-# plastic-hyperspectral-classification_using_CNN
-
-## Results and Visualizations
-
-## Results and Visualizations
-
-### 1. Spectral Signatures
-![Spectral Signatures](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/task1_pseudoRGB_and_spectra.png)
-
-### 2. Confusion Matrix
-![Confusion Matrix](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/confusion_matrix_test.png)
-
-### 3. PCA Analysis
-![PCA Analysis](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/pca_explained_variance_loadings.png)
-
-### 4. CNN Comparison
-![CNN Comparison](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/task6_CNN_comparison.png)
-
 # Plastic Classification Using Hyperspectral Imaging and Convolutional Neural Networks (CNN)
 
 ## Project Overview
@@ -162,6 +144,20 @@ Plastic-Hyperspectral-Classification/
 ## Conclusion
 
 This project demonstrates the application of hyperspectral imaging, dimensionality reduction, and deep learning for identifying different plastic materials. By combining spectral information with CNN-based classification, the project explores a computational approach to polymer identification with potential applications in automated material sorting and recycling.
+
+## Results and Visualizations
+
+### 1. Spectral Signatures
+![Spectral Signatures](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/task1_pseudoRGB_and_spectra.png)
+
+### 2. Confusion Matrix
+![Confusion Matrix](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/confusion_matrix_test.png)
+
+### 3. PCA Analysis
+![PCA Analysis](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/pca_explained_variance_loadings.png)
+
+### 4. CNN Comparison
+![CNN Comparison](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/task6_CNN_comparison.png)
 
 ---
 
