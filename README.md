@@ -2,17 +2,19 @@
 
 ## Results and Visualizations
 
-### Spectral Signatures
-![Spectral Signatures](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/ACTUAL_FILENAME.png)
+## Results and Visualizations
 
-### Confusion Matrix
-![Confusion Matrix](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/ACTUAL_FILENAME.png)
+### 1. Spectral Signatures
+![Spectral Signatures](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/task1_pseudoRGB_and_spectra.png)
 
-### PCA Analysis
-![PCA Analysis](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/ACTUAL_FILENAME.png)
+### 2. Confusion Matrix
+![Confusion Matrix](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/confusion_matrix_test.png)
 
-### CNN Comparison
-![CNN Comparison](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/ACTUAL_FILENAME.png)
+### 3. PCA Analysis
+![PCA Analysis](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/pca_explained_variance_loadings.png)
+
+### 4. CNN Comparison
+![CNN Comparison](plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/plastic-hyperspectral-classification_using_CNN/Results/Plots/task6_CNN_comparison.png)
 
 # Plastic Classification Using Hyperspectral Imaging and Convolutional Neural Networks (CNN)
 
