@@ -1,0 +1,5 @@
+Polymer,Support,TP,FP,FN,Precision,Recall,F1_Score
+HDPE,8,8,0,0,1,1,1
+PET,7,7,0,0,1,1,1
+PP,8,8,0,0,1,1,1
+PS,7,7,0,0,1,1,1

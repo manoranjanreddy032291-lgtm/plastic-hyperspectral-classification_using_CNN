@@ -1,0 +1,6 @@
+Configuration,ConvBlocks,DropoutRate,LearningRate,TrainAccuracy_Pct,ValAccuracy_Pct,MeanRecall_Pct,MacroPrecision_Pct,MacroF1_Pct,WeightedF1_Pct
+"Baseline: 3 blocks, dropout 0.3",3,0.3,0.001,100,100,100,100,100,100
+"Modified: 2 blocks, dropout 0.3",2,0.3,0.001,100,100,100,100,100,100
+"Modified: 3 blocks, dropout 0.5",3,0.5,0.001,97.8571428571428,93.3333333333333,93.75,94.4444444444444,93.3035714285714,93.2738095238095
+"LearningRate: High (0.01)",3,0.3,0.01,100,100,100,100,100,100
+"LearningRate: Low (0.0001)",3,0.3,0.0001,100,100,100,100,100,100

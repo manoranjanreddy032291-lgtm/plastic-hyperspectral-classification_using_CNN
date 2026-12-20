@@ -1,0 +1,7 @@
+Group,Configuration,LearningRate,DropoutRate,Accuracy_Pct,MeanRecall_Pct,MacroPrecision_Pct,MacroF1_Pct,WeightedF1_Pct
+LearningRate,High_LR_0.01,0.01,0.3,100,100,100,100,100
+LearningRate,Optimal_LR_0.001,0.001,0.3,100,100,100,100,100
+LearningRate,Low_LR_0.0001,0.0001,0.3,100,100,100,100,100
+DropoutRate,No_Dropout_0.0,0.001,0,100,100,100,100,100
+DropoutRate,Baseline_Dropout_0.3,0.001,0.3,100,100,100,100,100
+DropoutRate,Heavy_Dropout_0.6,0.001,0.6,100,100,100,100,100
